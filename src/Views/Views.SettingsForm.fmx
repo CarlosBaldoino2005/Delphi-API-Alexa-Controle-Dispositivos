@@ -1,0 +1,7 @@
+object SettingsForm: TSettingsForm
+  Left = 0
+  Top = 0
+  Caption = 'Configurações'
+  ClientHeight = 420
+  ClientWidth = 620
+end

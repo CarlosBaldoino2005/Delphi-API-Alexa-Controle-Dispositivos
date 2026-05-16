@@ -1,0 +1,7 @@
+object MainForm: TMainForm
+  Left = 0
+  Top = 0
+  Caption = 'Casa Inteligente'
+  ClientHeight = 720
+  ClientWidth = 1100
+end

@@ -1,0 +1,15 @@
+__history/
+*.dcu
+*.identcache
+*.local
+*.map
+*.exe
+*.res
+*.rsm
+*.stat
+*.tvsconfig
+Win32/
+Win64/
+Android/
+iOSDevice64/
+OSX64/
